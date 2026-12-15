@@ -358,7 +358,7 @@
    `(transient-key-exit ((t (:foreground ,organic-blue))) t)
    `(transient-key-stack ((t (:foreground ,organic-magenta))) t)
    `(transient-key-stay ((t (:foreground ,organic-green))) t)
-   `(transient-key-return ((t (:foreground ,organic-sun))) t)
+   `(transient-key-return ((t (:foreground ,organic-orange))) t)
 
    ;; Git-Gutter
    `(git-gutter:added ((t (:foreground ,organic-green)) t))
