@@ -411,6 +411,8 @@
    '(eglot-semantic-variable ((t (:inherit default))))
    '(eglot-semantic-type ((t (:inherit font-lock-type-face))))
    '(eglot-semantic-event ((t (:inherit font-lock-type-face))))
+   ;; Inlay hints at the size of the text around them.
+   '(eglot-inlay-hint-face ((t (:inherit shadow))))
 
    ;; Misc
    `(yas-field-highlight-face ((t (:background ,organic-highlight-blue))))
